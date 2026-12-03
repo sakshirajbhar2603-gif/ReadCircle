@@ -1,0 +1,6 @@
+{
+  "name": "ReadCircle",
+  "description": "Social reading and book discovery platform with personal reading shelves, progress tracking, spoiler-safe reviews, and community moderation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

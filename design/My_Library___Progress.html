@@ -1,0 +1,438 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ReadCircle — My Library &amp; Reading Progress</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="08ebe6df1e06af45===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'light-primary': '#712C00',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#92400E',
+        'light-on-primary-container': '#FFC2A5',
+        'light-secondary': '#006A63',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#99EFE5',
+        'light-on-secondary-container': '#006F67',
+        'light-tertiary': '#00446D',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#005C92',
+        'light-on-tertiary-container': '#A8D3FF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FDF9EF',
+        'light-on-background': '#1C1C16',
+        'light-surface': '#FDF9EF',
+        'light-surface-dim': '#DDDAD0',
+        'light-surface-bright': '#FDF9EF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F7F3E9',
+        'light-surface-container': '#F1EEE4',
+        'light-surface-container-high': '#ECE8DE',
+        'light-surface-container-highest': '#E6E2D8',
+        'light-on-surface': '#1C1C16',
+        'light-surface-variant': '#F9DDD1',
+        'light-on-surface-variant': '#55433A',
+        'light-outline': '#887269',
+        'light-outline-variant': '#DCC1B6',
+        'light-inverse-surface': '#31312A',
+        'light-inverse-on-surface': '#F4F0E7',
+        'light-inverse-primary': '#FFB693',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#FFB693',
+        'dark-on-primary': '#562000',
+        'dark-primary-container': '#92400E',
+        'dark-on-primary-container': '#FFC2A5',
+        'dark-secondary': '#80D5CB',
+        'dark-on-secondary': '#003733',
+        'dark-secondary-container': '#007068',
+        'dark-on-secondary-container': '#9AF0E5',
+        'dark-tertiary': '#98CBFF',
+        'dark-on-tertiary': '#003354',
+        'dark-tertiary-container': '#005C92',
+        'dark-on-tertiary-container': '#A8D3FF',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#14140E',
+        'dark-on-background': '#E6E2D8',
+        'dark-surface': '#14140E',
+        'dark-surface-dim': '#14140E',
+        'dark-surface-bright': '#3A3933',
+        'dark-surface-container-lowest': '#0F0E09',
+        'dark-surface-container-low': '#1C1C16',
+        'dark-surface-container': '#20201A',
+        'dark-surface-container-high': '#2B2A24',
+        'dark-surface-container-highest': '#36352E',
+        'dark-on-surface': '#E6E2D8',
+        'dark-surface-variant': '#55433A',
+        'dark-on-surface-variant': '#DCC1B6',
+        'dark-outline': '#A38C82',
+        'dark-outline-variant': '#55433A',
+        'dark-inverse-surface': '#E6E2D8',
+        'dark-inverse-on-surface': '#31312A',
+        'dark-inverse-primary': '#9A4614',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Fraunces"', 'sans-serif'],
+        'headline': ['"Fraunces"', 'sans-serif'],
+        'title': ['"Geologica"', 'sans-serif'],
+        'body': ['"Geologica"', 'sans-serif'],
+        'label': ['"Geologica"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '52px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&amp;family=Geologica:wght@400;500;600&amp;family=Red+Hat+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Top Application Shell Header -->
+    <header class="sticky top-0 z-30 bg-light-surface border-b border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin h-16 flex items-center justify-between gap-gutter-md">
+        <div class="flex items-center gap-gutter-xl">
+          <a href="../reader-home/ReaderHome.html" class="flex items-center gap-gutter-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary rounded">
+            <span class="w-8 h-8 rounded bg-light-primary text-light-on-primary inline-flex items-center justify-center">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">menu_book</span>
+            </span>
+            <span class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">ReadCircle</span>
+          </a>
+
+          <nav aria-label="Primary navigation" class="hidden md:flex items-center gap-gutter-lg">
+            <a href="../reader-home/ReaderHome.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface py-5 transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Home</a>
+            <a href="../discover/Discover.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface py-5 transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Discover</a>
+            <a href="../my-library/MyLibrary.html" aria-current="page" class="font-label text-label-lg text-light-primary border-b-2 border-light-primary py-5" data-design-text-token="label-lg">My Library</a>
+          </nav>
+        </div>
+
+        <div class="hidden sm:block flex-1 max-w-md">
+          <form id="global-search-form" role="search" class="flex items-center w-full rounded bg-light-surface-container-lowest border border-light-outline-variant focus-within:border-light-primary px-3 py-1.5 gap-gutter-sm">
+            <span class="material-symbols-outlined text-light-outline text-title-md" aria-hidden="true">search</span>
+            <input id="global-search-input" type="search" aria-label="Search books by title, author, or genre" placeholder="Search title, author, or genre..." class="w-full border-0 bg-transparent p-0 font-body text-body-md text-light-on-surface placeholder:text-light-outline focus:ring-0">
+            <button type="submit" aria-label="Submit search" class="inline-flex items-center justify-center px-2.5 py-1 rounded bg-light-surface-container text-light-on-surface-variant hover:bg-light-surface-container-high font-label text-label-md">
+              <span data-design-text-token="label-md">Search</span>
+            </button>
+          </form>
+        </div>
+
+        <div class="flex items-center gap-gutter-sm">
+          <a href="../reader-profile/ReaderProfile.html" class="flex items-center gap-gutter-sm p-1 pr-2.5 rounded-full hover:bg-light-surface-container-low">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAtGqmQaPKzeG54S9dR-jV2p9uf0ZN4sVKXV35pT03q2MW1js3uu1qxt5aaYJJ3c7Zv5wUu66RsLPmET2a3wqsMey6I49TDgJJ3xYLQRN66HDrVlFx2WjY4Tn7RV29HL7iluAS7q60lp2m0hqV1jcUGll2QjeRUzcftRWtxDAZ9j9GKIhXBIyFeoxEbuXruYF_zo3gC2PpthM3g3jZqzzy0tlAIQQ-Nn46a4DfIXLViBw-zZoGT" alt="Aanya Verma profile" class="w-8 h-8 rounded-full object-cover border border-light-outline-variant" data-stitch-original-src="c1836d50230f7963===../../images/avatar_aanya.jpg">
+            <span class="hidden lg:inline font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Aanya</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Workspace -->
+    <main class="flex-1 max-w-7xl w-full mx-auto px-gutter-md md:px-page-margin py-gutter-xl flex flex-col gap-gutter-xl">
+
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-gutter-md">
+        <div class="flex flex-col gap-gutter-xs">
+          <h1 class="font-headline text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">My Library</h1>
+          <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Manage your reading lists, update page progress, and keep your reading history current.</p>
+        </div>
+        <a href="../discover/Discover.html" class="inline-flex items-center gap-gutter-sm px-gutter-md py-2.5 rounded bg-light-primary text-light-on-primary hover:bg-light-primary-container font-label text-label-lg">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">add</span>
+          <span data-design-text-token="label-lg">Find a book</span>
+        </a>
+      </div>
+
+      <!-- Shelf Tabs (FR-LIB-04) -->
+      <div class="flex flex-wrap items-center gap-gutter-sm border-b border-light-outline-variant pb-gutter-sm" role="tablist" aria-label="Reading shelves">
+        <button type="button" role="tab" aria-selected="true" data-tab="reading" class="shelf-tab px-4 py-2 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg">Currently Reading (2)</button>
+        <button type="button" role="tab" aria-selected="false" data-tab="want" class="shelf-tab px-4 py-2 rounded-full bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant font-label text-label-lg">Want to Read (2)</button>
+        <button type="button" role="tab" aria-selected="false" data-tab="read" class="shelf-tab px-4 py-2 rounded-full bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant font-label text-label-lg">Read (1)</button>
+      </div>
+
+      <!-- Tab Panel: Currently Reading -->
+      <section id="panel-reading" class="shelf-panel grid grid-cols-1 md:grid-cols-2 gap-gutter-lg">
+        <!-- Book 1 -->
+        <article class="library-item rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex gap-gutter-md">
+          <a href="../book-detail/BookDetail.html" class="shrink-0">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBShDw-bk5Q5wdChbKBdOBk4DOsmjytTp1IhcWpwJl6h8q0HmP3ErFGxFo9gGciQzBCW1Hpn1hB52MFJhD8C-EKq2zEVml84JAMsk3YCmdWDM8ahh3o1dMPUFjnSmMoVXJARkZAKClI73xtykWBOvi2154ufvOnxZxC75o1N1zrQhzPMk5TraLBU5W-oLheM-lX9iSXikZGoXU1ZOVcWmr3MENGRIRi8PpRKi8eUuU5hvE98Qi9kQi-rC0WVw" alt="The Shadow Lines cover" class="w-24 h-36 object-cover rounded border border-light-outline-variant" data-stitch-original-src="9013b288fe9637c9===../../images/cover_shadow_lines.jpg">
+          </a>
+          <div class="flex-1 flex flex-col justify-between gap-gutter-sm">
+            <div>
+              <a href="../book-detail/BookDetail.html" class="hover:text-light-primary">
+                <h2 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">The Shadow Lines</h2>
+              </a>
+              <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Amitav Ghosh</p>
+            </div>
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <span class="lib-pct font-mono text-mono-md text-light-secondary tabular-nums" data-design-text-token="mono-md">Page 142 / 280 · 51%</span>
+            </div>
+            <div class="flex flex-wrap items-center gap-gutter-sm">
+              <input type="number" min="0" max="280" value="142" class="lib-page-input w-20 rounded border border-light-outline-variant bg-light-surface-container-lowest px-2 py-1 font-mono text-mono-md tabular-nums">
+              <button type="button" data-max="280" class="lib-save-btn px-3 py-1.5 rounded bg-light-primary text-light-on-primary font-label text-label-md">Save</button>
+              <button type="button" class="lib-remove-btn px-2.5 py-1.5 rounded border border-light-outline-variant text-light-on-surface-variant hover:text-light-error font-label text-label-md">Remove</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Book 2 -->
+        <article class="library-item rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex gap-gutter-md">
+          <a href="../book-detail/BookDetail.html" class="shrink-0">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrABBg7SstvBUocTaUZnrx77WIzJpblmxHwPh_bV6bCIF6iCJiNS-ZVFOxh0B4knLrHrTJ3v_p3_fAGBOfH5TA9_AAjykoTSjXaAOJwI22VVIN8uGUVlQInFGAdvizdmgYwkYpSSga8DGmIl_M6heRjaT4D73X5OmP6AXPaSKFf7ukcmh_-kgBBzctheisC2mE6bbXYVY5eolzh9bc9QXSDk6siEMP0KiDfwtLJJyXqaXDdhDHXx" alt="Indica cover" class="w-24 h-36 object-cover rounded border border-light-outline-variant" data-stitch-original-src="ccc614d4650c9922===../../images/cover_indica.jpg">
+          </a>
+          <div class="flex-1 flex flex-col justify-between gap-gutter-sm">
+            <div>
+              <a href="../book-detail/BookDetail.html" class="hover:text-light-primary">
+                <h2 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Indica</h2>
+              </a>
+              <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Pranay Lal</p>
+            </div>
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <span class="lib-pct font-mono text-mono-md text-light-secondary tabular-nums" data-design-text-token="mono-md">Page 96 / 584 · 16%</span>
+            </div>
+            <div class="flex flex-wrap items-center gap-gutter-sm">
+              <input type="number" min="0" max="584" value="96" class="lib-page-input w-20 rounded border border-light-outline-variant bg-light-surface-container-lowest px-2 py-1 font-mono text-mono-md tabular-nums">
+              <button type="button" data-max="584" class="lib-save-btn px-3 py-1.5 rounded bg-light-primary text-light-on-primary font-label text-label-md">Save</button>
+              <button type="button" class="lib-remove-btn px-2.5 py-1.5 rounded border border-light-outline-variant text-light-on-surface-variant hover:text-light-error font-label text-label-md">Remove</button>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <!-- Tab Panel: Want to Read -->
+      <section id="panel-want" class="shelf-panel hidden grid grid-cols-1 md:grid-cols-2 gap-gutter-lg">
+        <article class="library-item rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex gap-gutter-md">
+          <a href="../book-detail/BookDetail.html" class="shrink-0">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDNG6dHpb87_Gy85ZCBVVm0j9jj6781Fjmast9cKEAwiqUiCz5Fr4fOD81iGOejggSYKL6ru9UhcCX9lCS-3BiuyhzO2pC4R3Xx7SUJfu49dJkhC_0ajMDoNMjjqujTkmgs7xzhWlpUoKNKw0trU7uaJHJLzuHozbqN3kYoElbXdr8wwQ4Ao7aIkrqLlACLANrhOfy3sqI-n0j09GAoD0NKZhSkufAeLZsHMU7uN41coxwXgo5FII1d56yh" alt="Tomb of Sand cover" class="w-24 h-36 object-cover rounded border border-light-outline-variant" data-stitch-original-src="7ac4a9fd71342ea1===../../images/cover_tomb_of_sand.jpg">
+          </a>
+          <div class="flex-1 flex flex-col justify-between gap-gutter-sm">
+            <div>
+              <a href="../book-detail/BookDetail.html" class="hover:text-light-primary">
+                <h2 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Tomb of Sand</h2>
+              </a>
+              <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Geetanjali Shree · 739 pages</p>
+            </div>
+            <div class="flex flex-wrap items-center gap-gutter-sm">
+              <button type="button" class="start-reading-btn px-3 py-1.5 rounded bg-light-secondary text-light-on-secondary font-label text-label-md">Start reading</button>
+              <button type="button" class="lib-remove-btn px-2.5 py-1.5 rounded border border-light-outline-variant text-light-on-surface-variant hover:text-light-error font-label text-label-md">Remove</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="library-item rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex gap-gutter-md">
+          <a href="../book-detail/BookDetail.html" class="shrink-0">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAk_DkAZqlX-hrUEe_TJzdWOCEQhUQ9MZjPI9MvSqmWnuIVlXstTufXZOuwTcPBCqPLaOpFIoLZ76jWJ4TQWW--qljqcmFZ514A2O_ER59nqShTQ2kABFkUUl4Ze41Mdn1H4pkEgXdjZROy-LcLkerOgY9KeRBeXSV1iFtKWx-YaW149hOdipgOzyeCFfNsVEHKSkYCzKARWXs1V4xDZd-au8WCapXt0foO22PpeMTTSJ-JfHS-t9mpxp14" alt="Cobalt Blue cover" class="w-24 h-36 object-cover rounded border border-light-outline-variant" data-stitch-original-src="8e5631768a5f3a00===../../images/cover_cobalt_blue.jpg">
+          </a>
+          <div class="flex-1 flex flex-col justify-between gap-gutter-sm">
+            <div>
+              <a href="../book-detail/BookDetail.html" class="hover:text-light-primary">
+                <h2 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Cobalt Blue</h2>
+              </a>
+              <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Sachin Kundalkar · 240 pages</p>
+            </div>
+            <div class="flex flex-wrap items-center gap-gutter-sm">
+              <button type="button" class="start-reading-btn px-3 py-1.5 rounded bg-light-secondary text-light-on-secondary font-label text-label-md">Start reading</button>
+              <button type="button" class="lib-remove-btn px-2.5 py-1.5 rounded border border-light-outline-variant text-light-on-surface-variant hover:text-light-error font-label text-label-md">Remove</button>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <!-- Tab Panel: Read -->
+      <section id="panel-read" class="shelf-panel hidden grid grid-cols-1 md:grid-cols-2 gap-gutter-lg">
+        <article class="library-item rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex gap-gutter-md">
+          <a href="../book-detail/BookDetail.html" class="shrink-0">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBkx4hdnY57zkIrie-cOQmAaFsBKiHnJSARr3gPH6hR-vEQj2iXyWyMqAAwJKTpICqzFFiGYrq_B12kRRi5BUj4gHk5tM2IsIYkeI8Nda_8n_pTBAscYACYosqjrDMJqoVwvCWB2dSR3lk2wUJarc7_Zi3zx1Dgfqyc1y6CLyL9lAqyaSoR3PVxnrrLG0TPbYjkmtzR4zl1rho-5xTGQ406HTBK9QDcyb_Ll23Dk7TBN0EuFsudIRxqWkaNodgE0JM" alt="The Palace of Illusions cover" class="w-24 h-36 object-cover rounded border border-light-outline-variant" data-stitch-original-src="4fdc5d254faddcb1===../../images/cover_palace_illusions.jpg">
+          </a>
+          <div class="flex-1 flex flex-col justify-between gap-gutter-sm">
+            <div>
+              <a href="../book-detail/BookDetail.html" class="hover:text-light-primary">
+                <h2 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">The Palace of Illusions</h2>
+              </a>
+              <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Chitra Banerjee Divakaruni</p>
+            </div>
+            <span class="font-mono text-mono-md text-light-secondary tabular-nums" data-design-text-token="mono-md">Finished · Rated 5.0 ★</span>
+            <div class="flex flex-wrap items-center gap-gutter-sm">
+              <a href="../book-detail/BookDetail.html#write-review" class="px-3 py-1.5 rounded border border-light-outline-variant bg-light-surface-container-low font-label text-label-md text-light-on-surface hover:border-light-primary">Edit review</a>
+              <button type="button" class="lib-remove-btn px-2.5 py-1.5 rounded border border-light-outline-variant text-light-on-surface-variant hover:text-light-error font-label text-label-md">Remove</button>
+            </div>
+          </div>
+        </article>
+      </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-light-outline-variant bg-light-surface-container-low mt-gutter-xl">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin py-gutter-lg flex flex-col sm:flex-row items-start sm:items-center justify-between gap-gutter-md">
+        <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
+          ReadCircle · Social reading &amp; book discovery for Indian readers
+        </p>
+        <div class="flex flex-wrap items-center gap-gutter-lg">
+          <a href="../landing/Landing.html" class="font-label text-label-md text-light-on-surface-variant hover:text-light-on-surface" data-design-text-token="label-md">Public landing</a>
+          <a href="../settings/Settings.html" class="font-label text-label-md text-light-on-surface-variant hover:text-light-on-surface" data-design-text-token="label-md">Account settings</a>
+          <a href="../moderation/ModerationQueue.html" class="font-label text-label-md text-light-on-surface-variant hover:text-light-on-surface" data-design-text-token="label-md">Moderation queue</a>
+          <a href="../auth/Auth.html" class="font-label text-label-md text-light-on-surface-variant hover:text-light-on-surface" data-design-text-token="label-md">Sign out</a>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <div id="toast-banner" role="status" aria-live="polite" class="hidden fixed bottom-6 right-6 z-50 rounded bg-light-inverse-surface text-light-inverse-on-surface px-gutter-md py-3 flex items-center gap-gutter-sm border border-light-outline">
+    <span class="material-symbols-outlined text-title-md text-light-inverse-primary" aria-hidden="true">check_circle</span>
+    <span id="toast-text" class="font-label text-label-lg" data-design-text-token="label-lg">Updated</span>
+  </div>
+
+  <script>
+    (function () {
+      function showToast(msg) {
+        var toast = document.getElementById('toast-banner');
+        var text = document.getElementById('toast-text');
+        if (!toast || !text) return;
+        text.textContent = msg;
+        toast.classList.remove('hidden');
+        setTimeout(function () { toast.classList.add('hidden'); }, 2800);
+      }
+
+      var searchForm = document.getElementById('global-search-form');
+      var searchInput = document.getElementById('global-search-input');
+      if (searchForm && searchInput) {
+        searchForm.addEventListener('submit', function (e) {
+          e.preventDefault();
+          var q = searchInput.value.trim();
+          window.location.href = '../discover/Discover.html' + (q ? '?q=' + encodeURIComponent(q) : '');
+        });
+      }
+
+      var tabs = document.querySelectorAll('.shelf-tab');
+      var panels = document.querySelectorAll('.shelf-panel');
+      function activateTab(tabName) {
+        tabs.forEach(function (t) {
+          var isMatch = t.getAttribute('data-tab') === tabName;
+          t.setAttribute('aria-selected', isMatch ? 'true' : 'false');
+          t.classList.toggle('bg-light-primary', isMatch);
+          t.classList.toggle('text-light-on-primary', isMatch);
+          t.classList.toggle('bg-light-surface-container-lowest', !isMatch);
+          t.classList.toggle('text-light-on-surface-variant', !isMatch);
+          t.classList.toggle('border', !isMatch);
+          t.classList.toggle('border-light-outline-variant', !isMatch);
+        });
+        panels.forEach(function (p) {
+          p.classList.toggle('hidden', p.id !== 'panel-' + tabName);
+        });
+      }
+
+      tabs.forEach(function (t) {
+        t.addEventListener('click', function () {
+          activateTab(t.getAttribute('data-tab'));
+        });
+      });
+
+      try {
+        var params = new URLSearchParams(window.location.search);
+        var tabParam = params.get('tab');
+        if (tabParam && document.getElementById('panel-' + tabParam)) {
+          activateTab(tabParam);
+        }
+      } catch (e) {}
+
+      document.querySelectorAll('.lib-save-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var item = btn.closest('.library-item');
+          var input = item.querySelector('.lib-page-input');
+          var pctEl = item.querySelector('.lib-pct');
+          var max = parseInt(btn.getAttribute('data-max'), 10);
+          var val = parseInt(input.value, 10);
+          if (isNaN(val) || val < 0) val = 0;
+          if (val > max) val = max;
+          input.value = val;
+          var pct = Math.round((val / max) * 100);
+          pctEl.textContent = 'Page ' + val + ' / ' + max + ' · ' + pct + '%';
+          showToast('Progress saved (' + pct + '%)');
+        });
+      });
+
+      document.querySelectorAll('.start-reading-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          btn.textContent = 'Moved to Currently Reading';
+          btn.disabled = true;
+          btn.classList.add('opacity-70');
+          showToast('Book moved to Currently Reading');
+        });
+      });
+
+      document.querySelectorAll('.lib-remove-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var item = btn.closest('.library-item');
+          if (item) item.remove();
+          showToast('Book removed from shelf');
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>

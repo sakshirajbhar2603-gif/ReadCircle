@@ -1,0 +1,515 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ReadCircle — The Shadow Lines · Book Detail</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="08ebe6df1e06af45===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'light-primary': '#712C00',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#92400E',
+        'light-on-primary-container': '#FFC2A5',
+        'light-secondary': '#006A63',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#99EFE5',
+        'light-on-secondary-container': '#006F67',
+        'light-tertiary': '#00446D',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#005C92',
+        'light-on-tertiary-container': '#A8D3FF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FDF9EF',
+        'light-on-background': '#1C1C16',
+        'light-surface': '#FDF9EF',
+        'light-surface-dim': '#DDDAD0',
+        'light-surface-bright': '#FDF9EF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F7F3E9',
+        'light-surface-container': '#F1EEE4',
+        'light-surface-container-high': '#ECE8DE',
+        'light-surface-container-highest': '#E6E2D8',
+        'light-on-surface': '#1C1C16',
+        'light-surface-variant': '#F9DDD1',
+        'light-on-surface-variant': '#55433A',
+        'light-outline': '#887269',
+        'light-outline-variant': '#DCC1B6',
+        'light-inverse-surface': '#31312A',
+        'light-inverse-on-surface': '#F4F0E7',
+        'light-inverse-primary': '#FFB693',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#FFB693',
+        'dark-on-primary': '#562000',
+        'dark-primary-container': '#92400E',
+        'dark-on-primary-container': '#FFC2A5',
+        'dark-secondary': '#80D5CB',
+        'dark-on-secondary': '#003733',
+        'dark-secondary-container': '#007068',
+        'dark-on-secondary-container': '#9AF0E5',
+        'dark-tertiary': '#98CBFF',
+        'dark-on-tertiary': '#003354',
+        'dark-tertiary-container': '#005C92',
+        'dark-on-tertiary-container': '#A8D3FF',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#14140E',
+        'dark-on-background': '#E6E2D8',
+        'dark-surface': '#14140E',
+        'dark-surface-dim': '#14140E',
+        'dark-surface-bright': '#3A3933',
+        'dark-surface-container-lowest': '#0F0E09',
+        'dark-surface-container-low': '#1C1C16',
+        'dark-surface-container': '#20201A',
+        'dark-surface-container-high': '#2B2A24',
+        'dark-surface-container-highest': '#36352E',
+        'dark-on-surface': '#E6E2D8',
+        'dark-surface-variant': '#55433A',
+        'dark-on-surface-variant': '#DCC1B6',
+        'dark-outline': '#A38C82',
+        'dark-outline-variant': '#55433A',
+        'dark-inverse-surface': '#E6E2D8',
+        'dark-inverse-on-surface': '#31312A',
+        'dark-inverse-primary': '#9A4614',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Fraunces"', 'sans-serif'],
+        'headline': ['"Fraunces"', 'sans-serif'],
+        'title': ['"Geologica"', 'sans-serif'],
+        'body': ['"Geologica"', 'sans-serif'],
+        'label': ['"Geologica"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '52px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&amp;family=Geologica:wght@400;500;600&amp;family=Red+Hat+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Top Application Shell Header -->
+    <header class="sticky top-0 z-30 bg-light-surface border-b border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin h-16 flex items-center justify-between gap-gutter-md">
+        <div class="flex items-center gap-gutter-xl">
+          <a href="../reader-home/ReaderHome.html" class="flex items-center gap-gutter-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary rounded">
+            <span class="w-8 h-8 rounded bg-light-primary text-light-on-primary inline-flex items-center justify-center">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">menu_book</span>
+            </span>
+            <span class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">ReadCircle</span>
+          </a>
+
+          <nav aria-label="Primary navigation" class="hidden md:flex items-center gap-gutter-lg">
+            <a href="../reader-home/ReaderHome.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface py-5 transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Home</a>
+            <a href="../discover/Discover.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface py-5 transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Discover</a>
+            <a href="../my-library/MyLibrary.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface py-5 transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">My Library</a>
+          </nav>
+        </div>
+
+        <div class="hidden sm:block flex-1 max-w-md">
+          <form id="global-search-form" role="search" class="flex items-center w-full rounded bg-light-surface-container-lowest border border-light-outline-variant focus-within:border-light-primary px-3 py-1.5 gap-gutter-sm">
+            <span class="material-symbols-outlined text-light-outline text-title-md" aria-hidden="true">search</span>
+            <input id="global-search-input" type="search" aria-label="Search books by title, author, or genre" placeholder="Search title, author, or genre..." class="w-full border-0 bg-transparent p-0 font-body text-body-md text-light-on-surface placeholder:text-light-outline focus:ring-0">
+            <button type="submit" aria-label="Submit search" class="inline-flex items-center justify-center px-2.5 py-1 rounded bg-light-surface-container text-light-on-surface-variant hover:bg-light-surface-container-high font-label text-label-md">
+              <span data-design-text-token="label-md">Search</span>
+            </button>
+          </form>
+        </div>
+
+        <div class="flex items-center gap-gutter-sm">
+          <a href="../reader-profile/ReaderProfile.html" class="flex items-center gap-gutter-sm p-1 pr-2.5 rounded-full hover:bg-light-surface-container-low">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAtGqmQaPKzeG54S9dR-jV2p9uf0ZN4sVKXV35pT03q2MW1js3uu1qxt5aaYJJ3c7Zv5wUu66RsLPmET2a3wqsMey6I49TDgJJ3xYLQRN66HDrVlFx2WjY4Tn7RV29HL7iluAS7q60lp2m0hqV1jcUGll2QjeRUzcftRWtxDAZ9j9GKIhXBIyFeoxEbuXruYF_zo3gC2PpthM3g3jZqzzy0tlAIQQ-Nn46a4DfIXLViBw-zZoGT" alt="Aanya Verma profile" class="w-8 h-8 rounded-full object-cover border border-light-outline-variant" data-stitch-original-src="c1836d50230f7963===../../images/avatar_aanya.jpg">
+            <span class="hidden lg:inline font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Aanya</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 max-w-7xl w-full mx-auto px-gutter-md md:px-page-margin py-gutter-xl flex flex-col gap-section">
+
+      <!-- Contextual Back Link -->
+      <div>
+        <a href="../discover/Discover.html" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-on-surface-variant hover:text-light-primary">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>
+          <span data-design-text-token="label-lg">Back to Discover</span>
+        </a>
+      </div>
+
+      <!-- Book Metadata & Library Controls -->
+      <section aria-labelledby="book-title" class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+        <div class="lg:col-span-4 flex flex-col gap-gutter-md">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrBShDw-bk5Q5wdChbKBdOBk4DOsmjytTp1IhcWpwJl6h8q0HmP3ErFGxFo9gGciQzBCW1Hpn1hB52MFJhD8C-EKq2zEVml84JAMsk3YCmdWDM8ahh3o1dMPUFjnSmMoVXJARkZAKClI73xtykWBOvi2154ufvOnxZxC75o1N1zrQhzPMk5TraLBU5W-oLheM-lX9iSXikZGoXU1ZOVcWmr3MENGRIRi8PpRKi8eUuU5hvE98Qi9kQi-rC0WVw" alt="The Shadow Lines cover" class="w-full max-w-xs rounded-md border border-light-outline-variant object-cover" data-stitch-original-src="9013b288fe9637c9===../../images/cover_shadow_lines.jpg">
+
+          <!-- Reading Status & Progress Card -->
+          <div class="rounded-md bg-light-surface-container-low border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <label for="status-select" class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Reading status</label>
+              <select id="status-select" class="rounded border border-light-outline-variant bg-light-surface-container-lowest font-label text-label-lg text-light-on-surface focus:border-light-primary focus:ring-0">
+                <option value="reading" selected>Currently Reading</option>
+                <option value="want">Want to Read</option>
+                <option value="read">Read (Finished)</option>
+              </select>
+            </div>
+
+            <div class="flex flex-col gap-gutter-xs">
+              <div class="flex items-center justify-between">
+                <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Page progress</span>
+                <span id="detail-pct" class="font-mono text-mono-md text-light-secondary tabular-nums" data-design-text-token="mono-md">142 / 280 (51%)</span>
+              </div>
+              <div class="flex items-center gap-gutter-sm">
+                <input id="detail-page-input" type="number" min="0" max="280" value="142" class="w-24 rounded border border-light-outline-variant bg-light-surface-container-lowest px-2.5 py-1.5 font-mono text-mono-md text-light-on-surface tabular-nums focus:border-light-primary focus:ring-0">
+                <button id="detail-save-progress" type="button" class="flex-1 px-3 py-1.5 rounded bg-light-primary text-light-on-primary font-label text-label-md hover:bg-light-primary-container">
+                  <span data-design-text-token="label-md">Save progress</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-8 flex flex-col gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-sm">
+            <div class="flex flex-wrap items-center gap-gutter-sm">
+              <span class="px-2.5 py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-md" data-design-text-token="label-md">Literary Fiction</span>
+              <span class="font-mono text-mono-md text-light-on-surface-variant tabular-nums" data-design-text-token="mono-md">280 pages · Published 1988</span>
+            </div>
+            <h1 id="book-title" class="font-headline text-display-lg-mobile md:text-display-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">The Shadow Lines</h1>
+            <p class="font-title text-title-md text-light-on-surface-variant" data-design-text-token="title-md">by Amitav Ghosh</p>
+            <div class="flex items-center gap-gutter-md pt-gutter-xs">
+              <span id="aggregate-rating" class="font-mono text-mono-md text-light-primary tabular-nums" data-design-text-token="mono-md">4.6 ★</span>
+              <span id="review-count-label" class="font-body text-body-md text-light-on-surface-variant tabular-nums" data-design-text-token="body-md">418 ratings · 24 reviews</span>
+            </div>
+          </div>
+
+          <p class="font-body text-body-lg text-light-on-surface text-pretty max-w-prose" data-design-text-token="body-lg">
+            Spanning Calcutta, Dhaka, and London from the 1930s to the 1960s, The Shadow Lines traces two intertwined families across borders that exist on maps yet blur in memory. Through a young narrator&#39;s recollections of his uncle Tridib and cousin Ila, Amitav Ghosh examines belonging, nationalism, and the stories we inherit.
+          </p>
+
+          <!-- Write a Review Composer (FR-REV-01, FR-REV-02, FR-REV-03) -->
+          <section id="write-review" aria-labelledby="composer-heading" class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+            <h2 id="composer-heading" class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Rate &amp; Review this Book</h2>
+
+            <!-- Interactive Star Rating -->
+            <div class="flex items-center gap-gutter-sm" role="group" aria-label="Select star rating">
+              <span class="font-label text-label-md text-light-on-surface-variant mr-1" data-design-text-token="label-md">Your rating:</span>
+              <button type="button" data-star="1" class="star-btn p-1 text-light-primary" aria-label="1 star"><span class="material-symbols-outlined text-headline-sm" style="font-variation-settings: &#39;FILL&#39; 1;">star</span></button>
+              <button type="button" data-star="2" class="star-btn p-1 text-light-primary" aria-label="2 stars"><span class="material-symbols-outlined text-headline-sm" style="font-variation-settings: &#39;FILL&#39; 1;">star</span></button>
+              <button type="button" data-star="3" class="star-btn p-1 text-light-primary" aria-label="3 stars"><span class="material-symbols-outlined text-headline-sm" style="font-variation-settings: &#39;FILL&#39; 1;">star</span></button>
+              <button type="button" data-star="4" class="star-btn p-1 text-light-primary" aria-label="4 stars"><span class="material-symbols-outlined text-headline-sm" style="font-variation-settings: &#39;FILL&#39; 1;">star</span></button>
+              <button type="button" data-star="5" class="star-btn p-1 text-light-outline-variant" aria-label="5 stars"><span class="material-symbols-outlined text-headline-sm">star</span></button>
+              <span id="selected-rating-label" class="font-mono text-mono-md text-light-on-surface ml-2 tabular-nums" data-design-text-token="mono-md">4.0 / 5</span>
+            </div>
+
+            <form id="review-composer-form" class="flex flex-col gap-gutter-md">
+              <textarea id="review-textarea" rows="3" placeholder="Share what stood out to you—style, pacing, or themes..." class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest p-3 font-body text-body-md text-light-on-surface placeholder:text-light-outline focus:border-light-primary focus:ring-0"></textarea>
+
+              <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md">
+                <label class="inline-flex items-center gap-gutter-sm cursor-pointer">
+                  <input id="spoiler-checkbox" type="checkbox" class="rounded border-light-outline-variant text-light-primary focus:ring-light-primary">
+                  <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Contains plot spoilers (hide behind warning)</span>
+                </label>
+
+                <button type="submit" class="px-gutter-lg py-2.5 rounded bg-light-primary text-light-on-primary hover:bg-light-primary-container font-label text-label-lg transition-colors duration-state-change ease-state-change">
+                  <span data-design-text-token="label-lg">Publish review</span>
+                </button>
+              </div>
+            </form>
+          </section>
+
+          <!-- Reader Reviews List -->
+          <section aria-labelledby="book-reviews-heading" class="flex flex-col gap-gutter-md">
+            <h2 id="book-reviews-heading" class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Reader Reviews</h2>
+
+            <div id="reviews-list" class="flex flex-col gap-gutter-md">
+              <!-- Review 1 (Spoiler-concealed) -->
+              <article class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+                <header class="flex items-start justify-between gap-gutter-sm">
+                  <div>
+                    <a href="../reader-profile/ReaderProfile.html" class="font-title text-title-md text-light-on-surface hover:text-light-primary" data-design-text-token="title-md">Rohan Kulkarni</a>
+                    <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">3d ago</p>
+                  </div>
+                  <span class="font-mono text-mono-md text-light-primary tabular-nums" data-design-text-token="mono-md">5.0 ★</span>
+                </header>
+
+                <div class="spoiler-gate rounded bg-light-surface-variant border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-sm">
+                  <div class="flex items-center gap-gutter-sm">
+                    <span class="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">visibility_off</span>
+                    <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Spoiler warning — discusses Dhaka 1964 events</span>
+                  </div>
+                  <div>
+                    <button type="button" class="reveal-btn px-3 py-1.5 rounded bg-light-surface-container-lowest text-light-primary border border-light-outline-variant hover:border-light-primary font-label text-label-md">Reveal spoiler</button>
+                  </div>
+                </div>
+                <p class="spoiler-text hidden font-body text-body-md text-light-on-surface text-pretty max-w-prose" data-design-text-token="body-md">
+                  The way Ghosh circles back to the 1964 riots in Dhaka—and how long the narrator takes to piece together what actually happened to Tridib—hits with devastating quietness.
+                </p>
+
+                <footer class="flex items-center justify-between pt-gutter-sm border-t border-light-outline-variant">
+                  <button type="button" class="like-review-btn inline-flex items-center gap-gutter-xs font-label text-label-md text-light-on-surface-variant hover:text-light-primary" data-liked="false" data-count="14">
+                    <span class="material-symbols-outlined text-body-md" aria-hidden="true">thumb_up</span>
+                    <span class="like-count tabular-nums" data-design-text-token="label-md">14 helpful</span>
+                  </button>
+                  <button type="button" class="report-review-btn inline-flex items-center gap-gutter-xs font-label text-label-md text-light-on-surface-variant hover:text-light-error">
+                    <span class="material-symbols-outlined text-body-md" aria-hidden="true">flag</span>
+                    <span data-design-text-token="label-md">Report</span>
+                  </button>
+                </footer>
+              </article>
+
+              <!-- Review 2 (No spoiler) -->
+              <article class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+                <header class="flex items-start justify-between gap-gutter-sm">
+                  <div>
+                    <a href="../reader-profile/ReaderProfile.html" class="font-title text-title-md text-light-on-surface hover:text-light-primary" data-design-text-token="title-md">Meera Subramanian</a>
+                    <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">1w ago</p>
+                  </div>
+                  <span class="font-mono text-mono-md text-light-primary tabular-nums" data-design-text-token="mono-md">4.5 ★</span>
+                </header>
+                <p class="font-body text-body-md text-light-on-surface text-pretty max-w-prose" data-design-text-token="body-md">
+                  A gentle, layered novel about how places live inside people. If you are new to Amitav Ghosh, this is a wonderful starting point.
+                </p>
+                <footer class="flex items-center justify-between pt-gutter-sm border-t border-light-outline-variant">
+                  <button type="button" class="like-review-btn inline-flex items-center gap-gutter-xs font-label text-label-md text-light-on-surface-variant hover:text-light-primary" data-liked="false" data-count="9">
+                    <span class="material-symbols-outlined text-body-md" aria-hidden="true">thumb_up</span>
+                    <span class="like-count tabular-nums" data-design-text-token="label-md">9 helpful</span>
+                  </button>
+                  <button type="button" class="report-review-btn inline-flex items-center gap-gutter-xs font-label text-label-md text-light-on-surface-variant hover:text-light-error">
+                    <span class="material-symbols-outlined text-body-md" aria-hidden="true">flag</span>
+                    <span data-design-text-token="label-md">Report</span>
+                  </button>
+                </footer>
+              </article>
+            </div>
+          </section>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-light-outline-variant bg-light-surface-container-low mt-gutter-xl">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin py-gutter-lg flex flex-col sm:flex-row items-start sm:items-center justify-between gap-gutter-md">
+        <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
+          ReadCircle · Social reading &amp; book discovery for Indian readers
+        </p>
+        <div class="flex flex-wrap items-center gap-gutter-lg">
+          <a href="../landing/Landing.html" class="font-label text-label-md text-light-on-surface-variant hover:text-light-on-surface" data-design-text-token="label-md">Public landing</a>
+          <a href="../settings/Settings.html" class="font-label text-label-md text-light-on-surface-variant hover:text-light-on-surface" data-design-text-token="label-md">Account settings</a>
+          <a href="../moderation/ModerationQueue.html" class="font-label text-label-md text-light-on-surface-variant hover:text-light-on-surface" data-design-text-token="label-md">Moderation queue</a>
+          <a href="../auth/Auth.html" class="font-label text-label-md text-light-on-surface-variant hover:text-light-on-surface" data-design-text-token="label-md">Sign out</a>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <div id="toast-banner" role="status" aria-live="polite" class="hidden fixed bottom-6 right-6 z-50 rounded bg-light-inverse-surface text-light-inverse-on-surface px-gutter-md py-3 flex items-center gap-gutter-sm border border-light-outline">
+    <span class="material-symbols-outlined text-title-md text-light-inverse-primary" aria-hidden="true">check_circle</span>
+    <span id="toast-text" class="font-label text-label-lg" data-design-text-token="label-lg">Saved</span>
+  </div>
+
+  <script>
+    (function () {
+      var selectedStars = 4;
+      function showToast(msg) {
+        var toast = document.getElementById('toast-banner');
+        var text = document.getElementById('toast-text');
+        if (!toast || !text) return;
+        text.textContent = msg;
+        toast.classList.remove('hidden');
+        setTimeout(function () { toast.classList.add('hidden'); }, 2800);
+      }
+
+      var searchForm = document.getElementById('global-search-form');
+      var searchInput = document.getElementById('global-search-input');
+      if (searchForm && searchInput) {
+        searchForm.addEventListener('submit', function (e) {
+          e.preventDefault();
+          var q = searchInput.value.trim();
+          window.location.href = '../discover/Discover.html' + (q ? '?q=' + encodeURIComponent(q) : '');
+        });
+      }
+
+      var statusSelect = document.getElementById('status-select');
+      if (statusSelect) {
+        statusSelect.addEventListener('change', function () {
+          showToast('Reading status updated to ' + statusSelect.options[statusSelect.selectedIndex].text);
+        });
+      }
+
+      var saveProgressBtn = document.getElementById('detail-save-progress');
+      var pageInput = document.getElementById('detail-page-input');
+      var pctLabel = document.getElementById('detail-pct');
+      if (saveProgressBtn && pageInput && pctLabel) {
+        saveProgressBtn.addEventListener('click', function () {
+          var val = parseInt(pageInput.value, 10);
+          if (isNaN(val) || val < 0) val = 0;
+          if (val > 280) val = 280;
+          pageInput.value = val;
+          var pct = Math.round((val / 280) * 100);
+          pctLabel.textContent = val + ' / 280 (' + pct + '%)';
+          showToast('Saved progress: page ' + val);
+        });
+      }
+
+      var starBtns = document.querySelectorAll('.star-btn');
+      var ratingLabel = document.getElementById('selected-rating-label');
+      starBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          selectedStars = parseInt(btn.getAttribute('data-star'), 10);
+          starBtns.forEach(function (b) {
+            var s = parseInt(b.getAttribute('data-star'), 10);
+            var icon = b.querySelector('.material-symbols-outlined');
+            if (s <= selectedStars) {
+              b.classList.add('text-light-primary');
+              b.classList.remove('text-light-outline-variant');
+              if (icon) icon.style.fontVariationSettings = "'FILL' 1";
+            } else {
+              b.classList.remove('text-light-primary');
+              b.classList.add('text-light-outline-variant');
+              if (icon) icon.style.fontVariationSettings = "'FILL' 0";
+            }
+          });
+          if (ratingLabel) ratingLabel.textContent = selectedStars + '.0 / 5';
+        });
+      });
+
+      var composerForm = document.getElementById('review-composer-form');
+      var reviewTextarea = document.getElementById('review-textarea');
+      var spoilerCheckbox = document.getElementById('spoiler-checkbox');
+      var reviewsList = document.getElementById('reviews-list');
+
+      if (composerForm && reviewTextarea && reviewsList) {
+        composerForm.addEventListener('submit', function (e) {
+          e.preventDefault();
+          var text = reviewTextarea.value.trim();
+          if (!text) {
+            showToast('Please enter review text before publishing');
+            return;
+          }
+          var isSpoiler = spoilerCheckbox && spoilerCheckbox.checked;
+          var article = document.createElement('article');
+          article.className = 'rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-md';
+          article.innerHTML =
+            '<header class="flex items-start justify-between gap-gutter-sm">' +
+            '<div><span class="font-title text-title-md text-light-on-surface">Aanya Verma</span><p class="font-body text-body-sm text-light-on-surface-variant">Just now</p></div>' +
+            '<span class="font-mono text-mono-md text-light-primary tabular-nums">' + selectedStars + '.0 ★</span>' +
+            '</header>' +
+            (isSpoiler
+              ? '<div class="rounded bg-light-surface-variant border border-light-outline-variant p-gutter-md flex items-center justify-between gap-gutter-sm"><span class="font-label text-label-lg text-light-on-surface">Spoiler warning — hidden by default</span><button type="button" onclick="this.parentElement.nextElementSibling.classList.remove(\'hidden\'); this.parentElement.classList.add(\'hidden\');" class="px-3 py-1.5 rounded bg-light-surface-container-lowest text-light-primary border border-light-outline-variant font-label text-label-md">Reveal spoiler</button></div>'
+              : '') +
+            '<p class="' + (isSpoiler ? 'hidden ' : '') + 'font-body text-body-md text-light-on-surface text-pretty max-w-prose"></p>';
+          article.querySelector('p:last-of-type').textContent = text;
+          reviewsList.insertBefore(article, reviewsList.firstChild);
+          reviewTextarea.value = '';
+          if (spoilerCheckbox) spoilerCheckbox.checked = false;
+          showToast('Review published');
+        });
+      }
+
+      document.querySelectorAll('.reveal-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var card = btn.closest('article');
+          if (!card) return;
+          var gate = card.querySelector('.spoiler-gate');
+          var text = card.querySelector('.spoiler-text');
+          if (gate) gate.classList.add('hidden');
+          if (text) text.classList.remove('hidden');
+        });
+      });
+
+      document.querySelectorAll('.like-review-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var liked = btn.getAttribute('data-liked') === 'true';
+          var count = parseInt(btn.getAttribute('data-count'), 10);
+          var label = btn.querySelector('.like-count');
+          if (!liked) {
+            btn.setAttribute('data-liked', 'true');
+            btn.setAttribute('data-count', count + 1);
+            btn.classList.add('text-light-primary');
+            if (label) label.textContent = (count + 1) + ' helpful';
+          } else {
+            btn.setAttribute('data-liked', 'false');
+            btn.setAttribute('data-count', count - 1);
+            btn.classList.remove('text-light-primary');
+            if (label) label.textContent = (count - 1) + ' helpful';
+          }
+        });
+      });
+
+      document.querySelectorAll('.report-review-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          showToast('Review flagged for moderator review');
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>

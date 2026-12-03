@@ -1,0 +1,261 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ReadCircle — Discover Books, Track Reading &amp; Discuss Without Spoilers</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="08ebe6df1e06af45===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'light-primary': '#712C00',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#92400E',
+        'light-on-primary-container': '#FFC2A5',
+        'light-secondary': '#006A63',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#99EFE5',
+        'light-on-secondary-container': '#006F67',
+        'light-tertiary': '#00446D',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#005C92',
+        'light-on-tertiary-container': '#A8D3FF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FDF9EF',
+        'light-on-background': '#1C1C16',
+        'light-surface': '#FDF9EF',
+        'light-surface-dim': '#DDDAD0',
+        'light-surface-bright': '#FDF9EF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F7F3E9',
+        'light-surface-container': '#F1EEE4',
+        'light-surface-container-high': '#ECE8DE',
+        'light-surface-container-highest': '#E6E2D8',
+        'light-on-surface': '#1C1C16',
+        'light-surface-variant': '#F9DDD1',
+        'light-on-surface-variant': '#55433A',
+        'light-outline': '#887269',
+        'light-outline-variant': '#DCC1B6',
+        'light-inverse-surface': '#31312A',
+        'light-inverse-on-surface': '#F4F0E7',
+        'light-inverse-primary': '#FFB693',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#FFB693',
+        'dark-on-primary': '#562000',
+        'dark-primary-container': '#92400E',
+        'dark-on-primary-container': '#FFC2A5',
+        'dark-secondary': '#80D5CB',
+        'dark-on-secondary': '#003733',
+        'dark-secondary-container': '#007068',
+        'dark-on-secondary-container': '#9AF0E5',
+        'dark-tertiary': '#98CBFF',
+        'dark-on-tertiary': '#003354',
+        'dark-tertiary-container': '#005C92',
+        'dark-on-tertiary-container': '#A8D3FF',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#14140E',
+        'dark-on-background': '#E6E2D8',
+        'dark-surface': '#14140E',
+        'dark-surface-dim': '#14140E',
+        'dark-surface-bright': '#3A3933',
+        'dark-surface-container-lowest': '#0F0E09',
+        'dark-surface-container-low': '#1C1C16',
+        'dark-surface-container': '#20201A',
+        'dark-surface-container-high': '#2B2A24',
+        'dark-surface-container-highest': '#36352E',
+        'dark-on-surface': '#E6E2D8',
+        'dark-surface-variant': '#55433A',
+        'dark-on-surface-variant': '#DCC1B6',
+        'dark-outline': '#A38C82',
+        'dark-outline-variant': '#55433A',
+        'dark-inverse-surface': '#E6E2D8',
+        'dark-inverse-on-surface': '#31312A',
+        'dark-inverse-primary': '#9A4614',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Fraunces"', 'sans-serif'],
+        'headline': ['"Fraunces"', 'sans-serif'],
+        'title': ['"Geologica"', 'sans-serif'],
+        'body': ['"Geologica"', 'sans-serif'],
+        'label': ['"Geologica"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '52px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&amp;family=Geologica:wght@400;500;600&amp;family=Red+Hat+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Public Visitor Header -->
+    <header class="sticky top-0 z-30 bg-light-surface border-b border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin h-16 flex items-center justify-between gap-gutter-md">
+        <a href="../landing/Landing.html" class="flex items-center gap-gutter-sm">
+          <span class="w-8 h-8 rounded bg-light-primary text-light-on-primary inline-flex items-center justify-center">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">menu_book</span>
+          </span>
+          <span class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">ReadCircle</span>
+        </a>
+
+        <div class="flex items-center gap-gutter-md">
+          <a href="../discover/Discover.html" class="hidden sm:inline font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface">Browse catalogue</a>
+          <a href="../auth/Auth.html?mode=signin" class="px-gutter-md py-2 rounded border border-light-outline-variant bg-light-surface-container-lowest hover:border-light-primary font-label text-label-lg text-light-on-surface">Sign in</a>
+          <a href="../auth/Auth.html?mode=signup" class="px-gutter-md py-2 rounded bg-light-primary text-light-on-primary hover:bg-light-primary-container font-label text-label-lg">Create account</a>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1 max-w-7xl w-full mx-auto px-gutter-md md:px-page-margin py-gutter-xl flex flex-col gap-section">
+      <!-- Hero Section -->
+      <section class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+        <div class="lg:col-span-6 flex flex-col gap-gutter-lg">
+          <h1 class="font-headline text-display-lg-mobile md:text-display-lg text-light-on-surface text-balance" data-design-text-token="display-lg">
+            One calm place to discover books, track pages, and talk without spoilers.
+          </h1>
+          <p class="font-body text-body-lg text-light-on-surface-variant text-pretty max-w-prose" data-design-text-token="body-lg">
+            Built for Indian readers who want a thoughtful reading workspace—keep your Want to Read and Currently Reading shelves organized, log page progress, and share reviews behind clear spoiler warnings.
+          </p>
+          <div class="flex flex-wrap items-center gap-gutter-md">
+            <a href="../auth/Auth.html?mode=signup" class="px-gutter-lg py-3 rounded bg-light-primary text-light-on-primary hover:bg-light-primary-container font-label text-label-lg">Start your reading shelf</a>
+            <a href="../reader-home/ReaderHome.html" class="px-gutter-lg py-3 rounded border border-light-outline-variant bg-light-surface-container-lowest hover:border-light-primary font-label text-label-lg text-light-on-surface">Explore reader demo</a>
+          </div>
+        </div>
+
+        <div class="lg:col-span-6">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrAQXvRM9ho62fluMEoOTx8im2z2WpOmeO1ZJmbANGQlu_dbZMrVLqwy4GfKO1nj3ur3-WMK6gqTxHy1J0aTGcXr8NjaViBTgw6gbCoksNydoM7t6TQIGIkaPr2EgBOdYrga1OnfRifLNQf2o7t_QEv6IOuqb7X-JilNOPVj7t1QwOV4yAWfJwa_WDTB4MNJPYnMkhR8epcVYGLQ74udPgME7zFd7qfLHxWLtskho2F0eym3Mrbml5W_Did-I2U" alt="Open book and tea on warm linen table" class="w-full rounded-md border border-light-outline-variant object-cover" data-stitch-original-src="d8c8a0ca39c1e09a===../../images/hero_reading_circle.jpg">
+        </div>
+      </section>
+
+      <!-- Public Catalogue Search Preview -->
+      <section class="rounded-md bg-light-surface-container-low border border-light-outline-variant p-gutter-xl flex flex-col gap-gutter-lg">
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-gutter-md">
+          <div>
+            <h2 class="font-headline text-headline-md text-light-on-surface">Browse the Public Catalogue</h2>
+            <p class="font-body text-body-md text-light-on-surface-variant">Search titles and read spoiler-safe community reviews before creating an account.</p>
+          </div>
+          <form id="landing-search-form" class="flex items-center gap-gutter-sm w-full md:w-96">
+            <input id="landing-search-input" type="search" placeholder="Search title or author..." class="flex-1 rounded border border-light-outline-variant bg-light-surface-container-lowest px-3 py-2 font-body text-body-md">
+            <button type="submit" class="px-gutter-md py-2 rounded bg-light-primary text-light-on-primary font-label text-label-lg">Search</button>
+          </form>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-md">
+          <a href="../book-detail/BookDetail.html" class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-sm hover:border-light-primary">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBShDw-bk5Q5wdChbKBdOBk4DOsmjytTp1IhcWpwJl6h8q0HmP3ErFGxFo9gGciQzBCW1Hpn1hB52MFJhD8C-EKq2zEVml84JAMsk3YCmdWDM8ahh3o1dMPUFjnSmMoVXJARkZAKClI73xtykWBOvi2154ufvOnxZxC75o1N1zrQhzPMk5TraLBU5W-oLheM-lX9iSXikZGoXU1ZOVcWmr3MENGRIRi8PpRKi8eUuU5hvE98Qi9kQi-rC0WVw" alt="The Shadow Lines" class="w-full h-48 object-cover rounded" data-stitch-original-src="9013b288fe9637c9===../../images/cover_shadow_lines.jpg">
+            <h3 class="font-headline text-headline-sm text-light-on-surface">The Shadow Lines</h3>
+            <p class="font-body text-body-sm text-light-on-surface-variant">Amitav Ghosh</p>
+          </a>
+          <a href="../book-detail/BookDetail.html" class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-sm hover:border-light-primary">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDNG6dHpb87_Gy85ZCBVVm0j9jj6781Fjmast9cKEAwiqUiCz5Fr4fOD81iGOejggSYKL6ru9UhcCX9lCS-3BiuyhzO2pC4R3Xx7SUJfu49dJkhC_0ajMDoNMjjqujTkmgs7xzhWlpUoKNKw0trU7uaJHJLzuHozbqN3kYoElbXdr8wwQ4Ao7aIkrqLlACLANrhOfy3sqI-n0j09GAoD0NKZhSkufAeLZsHMU7uN41coxwXgo5FII1d56yh" alt="Tomb of Sand" class="w-full h-48 object-cover rounded" data-stitch-original-src="7ac4a9fd71342ea1===../../images/cover_tomb_of_sand.jpg">
+            <h3 class="font-headline text-headline-sm text-light-on-surface">Tomb of Sand</h3>
+            <p class="font-body text-body-sm text-light-on-surface-variant">Geetanjali Shree</p>
+          </a>
+          <a href="../book-detail/BookDetail.html" class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-sm hover:border-light-primary">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrABBg7SstvBUocTaUZnrx77WIzJpblmxHwPh_bV6bCIF6iCJiNS-ZVFOxh0B4knLrHrTJ3v_p3_fAGBOfH5TA9_AAjykoTSjXaAOJwI22VVIN8uGUVlQInFGAdvizdmgYwkYpSSga8DGmIl_M6heRjaT4D73X5OmP6AXPaSKFf7ukcmh_-kgBBzctheisC2mE6bbXYVY5eolzh9bc9QXSDk6siEMP0KiDfwtLJJyXqaXDdhDHXx" alt="Indica" class="w-full h-48 object-cover rounded" data-stitch-original-src="ccc614d4650c9922===../../images/cover_indica.jpg">
+            <h3 class="font-headline text-headline-sm text-light-on-surface">Indica</h3>
+            <p class="font-body text-body-sm text-light-on-surface-variant">Pranay Lal</p>
+          </a>
+          <a href="../book-detail/BookDetail.html" class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-sm hover:border-light-primary">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBkx4hdnY57zkIrie-cOQmAaFsBKiHnJSARr3gPH6hR-vEQj2iXyWyMqAAwJKTpICqzFFiGYrq_B12kRRi5BUj4gHk5tM2IsIYkeI8Nda_8n_pTBAscYACYosqjrDMJqoVwvCWB2dSR3lk2wUJarc7_Zi3zx1Dgfqyc1y6CLyL9lAqyaSoR3PVxnrrLG0TPbYjkmtzR4zl1rho-5xTGQ406HTBK9QDcyb_Ll23Dk7TBN0EuFsudIRxqWkaNodgE0JM" alt="The Palace of Illusions" class="w-full h-48 object-cover rounded" data-stitch-original-src="4fdc5d254faddcb1===../../images/cover_palace_illusions.jpg">
+            <h3 class="font-headline text-headline-sm text-light-on-surface">The Palace of Illusions</h3>
+            <p class="font-body text-body-sm text-light-on-surface-variant">Chitra Banerjee Divakaruni</p>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-light-outline-variant bg-light-surface-container-low">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin py-gutter-lg flex flex-col sm:flex-row items-start sm:items-center justify-between gap-gutter-md">
+        <p class="font-body text-body-sm text-light-on-surface-variant">ReadCircle · Social reading &amp; book discovery for Indian readers</p>
+        <div class="flex items-center gap-gutter-lg">
+          <a href="../auth/Auth.html" class="font-label text-label-md text-light-on-surface-variant hover:text-light-on-surface">Sign in</a>
+          <a href="../discover/Discover.html" class="font-label text-label-md text-light-on-surface-variant hover:text-light-on-surface">Catalogue</a>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      var form = document.getElementById('landing-search-form');
+      var input = document.getElementById('landing-search-input');
+      if (form && input) {
+        form.addEventListener('submit', function (e) {
+          e.preventDefault();
+          var q = input.value.trim();
+          window.location.href = '../discover/Discover.html' + (q ? '?q=' + encodeURIComponent(q) : '');
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>
