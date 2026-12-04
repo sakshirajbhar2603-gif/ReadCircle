@@ -1,5 +1,13 @@
 # Changelog
 
+## [2026-12-04] Backend verification
+Verified:
+- `npm run lint` passes.
+- `npm run build` passes.
+- Unit tests pass (6 assertions across crypto and domain rules).
+Pending:
+- MongoDB integration suite and live server checks could not run because MongoDB is unavailable at `127.0.0.1:27017`.
+
 ## [2026-12-04]
 Added:
 - `/docs` persistent AI context system (`CONTEXT.md`, `REQUIREMENTS.md`, `ARCHITECTURE.md`, `API_CONTRACT.md`, `DATABASE.md`, `DECISIONS.md`, `BUSINESS_RULES.md`, `SECURITY.md`, `ERROR_HANDLING.md`, `VALIDATION.md`, `TESTING.md`, `DEPLOYMENT.md`, `CHANGELOG.md`, `TODO.md`).

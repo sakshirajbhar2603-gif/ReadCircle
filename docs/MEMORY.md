@@ -1,8 +1,8 @@
 # PROJECT MEMORY
 
 ## Current State
-- **Backend Status:** Production-ready modular Express + TypeScript + MongoDB backend implemented.
-- **Current Module:** Verification & final production readiness checks.
+- **Backend Status:** All known MVP modules are implemented; static checks pass. Database-backed verification remains pending because MongoDB is unavailable in this environment.
+- **Current Module:** Integration verification.
 - **Current Phase:** Phase 1 — MVP (Discover, save, track, review, report, moderate).
 
 ## Completed
@@ -29,11 +29,12 @@
 - `NODE_ENV=production` requires `SESSION_SECRET` >= 32 characters.
 
 ## Known Issues
-- None active. External email/book-metadata providers are abstracted/curated for MVP until vendor credentials are supplied.
+- Local MongoDB is not running/available at `127.0.0.1:27017`; integration suite and live startup need a MongoDB instance.
+- External email/book-metadata providers are abstracted/curated for MVP until vendor credentials are supplied.
 
 ## Next Actions
-- Run live server smoke check (`tsx server.ts` -> `/api/health`, `/api/books`, `/`).
-- Run full `npm run lint`, `npm run build`, and `npm test`.
+- Start MongoDB, run `npm test`, and smoke check `tsx server.ts` (`/api/health`, `/api/books`, `/`).
+- Re-run `npm run lint` and `npm run build` after any backend changes.
 
 ## Important Files
 - `server.ts` — App bootstrap, DB connection, seeding, Vite/static serving, graceful shutdown.

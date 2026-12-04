@@ -15,3 +15,4 @@
 - [x] Wire `server/app.ts` and `server.ts`, preserve frontend compatibility
 - [x] Add unit & integration tests (`tests/unit`, `tests/integration`) and run full suite
 - [x] Update `README.md`, `.env.example`, and sync `/docs`
+- [ ] Start or provision MongoDB and rerun integration tests plus live API smoke checks; current attempt cannot connect to `127.0.0.1:27017`.
