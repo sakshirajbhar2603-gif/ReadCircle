@@ -1,5 +1,6 @@
 import React, { createContext, useCallback, useContext, useEffect, useState } from 'react';
 import type { SessionUser } from '../types/readcircle.ts';
+import { apiUrl } from '../utils/apiUrl.ts';
 
 export interface ReportTarget {
   targetType: 'review' | 'comment' | 'user';
@@ -90,7 +91,7 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
       if (token) {
         headers.set('Authorization', `Bearer ${token}`);
       }
-      const res = await fetch(url, { ...init, headers });
+      const res = await fetch(apiUrl(url), { ...init, headers });
       const data = await res.json().catch(() => ({}));
       if (!res.ok) {
         throw new Error(data.error || `Request failed (${res.status})`);
@@ -116,7 +117,7 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
 
   const loginAsDemo = useCallback(async () => {
     try {
-      const res = await fetch('/api/auth/demo', { method: 'POST' });
+      const res = await fetch(apiUrl('/api/auth/demo'), { method: 'POST' });
       const data = await res.json();
       if (!res.ok) {
         showToast(data.error || 'Could not start demo session');
@@ -133,7 +134,7 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
 
   const logout = useCallback(async () => {
     try {
-      await fetch('/api/auth/logout', {
+      await fetch(apiUrl('/api/auth/logout'), {
         method: 'POST',
         headers: token ? { Authorization: `Bearer ${token}` } : {},
       });

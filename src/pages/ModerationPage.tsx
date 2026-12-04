@@ -1,6 +1,7 @@
 import React, { useCallback, useEffect, useState } from 'react';
 import { AppFooter } from '../components/AppShell.tsx';
 import { useApp } from '../context/AppContext.tsx';
+import { apiUrl } from '../utils/apiUrl.ts';
 import type { AuditEvent, ModerationReport, SessionUser } from '../types/readcircle.ts';
 import { formatRelativeTime } from '../utils/format.ts';
 
@@ -83,7 +84,7 @@ export const ModerationPage: React.FC = () => {
       setPasscode('');
       showToast('Moderator access granted');
       // Load queue directly with new token
-      const queueRes = await fetch('/api/moderation/queue', {
+      const queueRes = await fetch(apiUrl('/api/moderation/queue'), {
         headers: { Authorization: `Bearer ${res.token}` },
       }).then((r) => r.json());
       setReports(queueRes.reports || []);

@@ -55,6 +55,7 @@ docs/                 # Persistent AI/developer context & API contract
 ```
 
 ## Deployment
-1. Set `NODE_ENV=production`, `MONGODB_URI`, and a strong `SESSION_SECRET` (32+ chars).
-2. Run `npm run lint && npm run build`.
-3. Start the server (`tsx server.ts`) and verify `GET /api/health` returns `200` with `"database": "connected"`.
+1. Deploy the Express backend as a web service and set `NODE_ENV=production`, `MONGODB_URI`, a strong `SESSION_SECRET` (32+ chars), and `APP_URL` to the frontend origin.
+2. For a separately hosted Vercel frontend, set `VITE_API_BASE_URL` to the backend origin (for example, `https://readcircle-api.onrender.com`) before building. Redeploy after changing it.
+3. Set `VITE_API_BASE_URL` to empty when the frontend and backend share one origin.
+4. Run `npm run lint && npm run build` and verify the backend `GET /api/health` returns `200` with `"database": "connected"`.
