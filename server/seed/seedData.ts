@@ -227,6 +227,7 @@ export const SEED_BOOKS: SeedBook[] = [
     genreLabel: 'Non-Fiction · Self-Help',
     totalPages: 320,
     publishedYear: 2018,
+    coverUrl: 'https://images3.penguinrandomhouse.com/cover/9780735211292',
     description:
       'A practical guide to building good habits and breaking bad ones through small, consistent changes and systems for lasting improvement.',
     baseRating: 0,

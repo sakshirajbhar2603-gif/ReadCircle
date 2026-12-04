@@ -25,13 +25,19 @@ export async function ensureSeedDatabase(): Promise<void> {
   const existingUsersCount = await UserModel.countDocuments();
 
   const seededBooks = await BookModel.bulkWrite(
-    SEED_BOOKS.map((book) => ({
-      updateOne: {
-        filter: { id: book.id },
-        update: { $setOnInsert: book },
-        upsert: true,
-      },
-    }))
+    SEED_BOOKS.map((book) => {
+      const { coverUrl, ...bookFields } = book;
+      return {
+        updateOne: {
+          filter: { id: book.id },
+          update: {
+            $setOnInsert: bookFields,
+            ...(coverUrl ? { $set: { coverUrl } } : {}),
+          },
+          upsert: true,
+        },
+      };
+    })
   );
 
   if (existingUsersCount === 0) {
