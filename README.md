@@ -1,20 +1,60 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# ReadCircle
 
-# Run and deploy your AI Studio app
+A social reading and book discovery platform built with React, TypeScript, Node.js, Express, and MongoDB.
 
-This contains everything you need to run your app locally.
+## Tech Stack
+- **Frontend:** React 19, Vite 8, TypeScript, Tailwind CSS
+- **Backend:** Node.js, Express, Mongoose (MongoDB), Zod, Helmet, CORS
+- **Testing:** `node:test`, `tsx`, `supertest`
 
-View your app in AI Studio: https://ai.studio/apps/efd636b9-ab07-4372-b9e9-19a2e94e722f
+## Requirements
+- Node.js 22+
+- MongoDB running locally (default `mongodb://127.0.0.1:27017/readcircle`) or via `MONGODB_URI`
 
-## Run Locally
-
-**Prerequisites:**  Node.js
-
-
+## Installation & Environment Setup
 1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+   ```bash
+   npm install
+   ```
+2. Copy `.env.example` to `.env` and configure variables (`MONGODB_URI`, `SESSION_SECRET`, etc.).
+
+## Running Locally
+```bash
+npm run dev
+```
+Starts the Express API and Vite frontend server on `http://localhost:3000`. Seed data (curated books, demo accounts, initial library/reviews/moderation queue) is initialized automatically if MongoDB is empty.
+
+## Scripts
+- `npm run dev` — Start development server (`tsx server.ts`)
+- `npm run lint` — TypeScript typecheck (`tsc --noEmit`)
+- `npm run build` — Build frontend bundle (`vite build`)
+- `npm test` — Run unit and MongoDB API integration tests
+
+## Architecture & API Documentation
+All persistent architecture, requirements, API contracts, database schemas, security rules, and decision logs live in [docs/](docs/CONTEXT.md).
+
+## Project Structure
+```text
+server.ts             # Application bootstrap & graceful shutdown
+server/
+  app.ts              # Express app configuration (Helmet, CORS, routes, error handler)
+  config/             # Environment, MongoDB connection, structured logger
+  constants/          # Shared limits and error codes
+  controllers/        # HTTP request/response adapters
+  middlewares/        # Auth, RBAC, Zod validation, rate limiting, error handling
+  models/             # Mongoose schemas & indexes
+  repositories/       # Scoped MongoDB data access
+  routes/             # Express route definitions (/api/*)
+  seed/               # Idempotent curated catalogue & demo seed
+  services/           # Business logic & domain rules
+  utils/              # Crypto/token helpers, error classes, sanitization
+  validators/         # Zod request schemas
+src/                  # React frontend application
+tests/                # Unit and API integration tests
+docs/                 # Persistent AI/developer context & API contract
+```
+
+## Deployment
+1. Set `NODE_ENV=production`, `MONGODB_URI`, and a strong `SESSION_SECRET` (32+ chars).
+2. Run `npm run lint && npm run build`.
+3. Start the server (`tsx server.ts`) and verify `GET /api/health` returns `200` with `"database": "connected"`.

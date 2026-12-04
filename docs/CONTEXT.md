@@ -1,0 +1,24 @@
+# ReadCircle — Project Context
+
+- **Project Name:** ReadCircle
+- **Purpose:** Social reading and book discovery platform where readers discover books, manage personal reading shelves and page progress, share spoiler-aware ratings/reviews, follow/block other readers, and report policy-violating content to moderators.
+- **Target Users:** Visitors, Readers (students, regular readers, beginner readers), Moderators, and Platform Administrators (India initial pilot cohort).
+- **Core Modules:**
+  - Identity & Authentication (register, verify email, login, logout, password reset, demo reader session)
+  - User Profile, Privacy & Social Graph (profile edit, visibility preferences, follow/unfollow, block/unblock, account deletion/anonymization)
+  - Book Catalogue & Discovery (search by title/author/genre, filter, sort, paginate, book detail)
+  - Personal Library & Progress (Want to Read, Currently Reading, Read, page progress, completion history)
+  - Ratings, Reviews & Spoiler Controls (one active review/rating per user+book, spoiler flags, helpful votes)
+  - Reporting, Moderation & Audit (content reporting, moderator passcode access, moderation queue, dismiss/remove/suspend/restore, audit log)
+- **Technology Stack:** React 19 + Vite 8 + TypeScript (frontend in `src/`), Node.js + Express + TypeScript (backend in `server/`), MongoDB via Mongoose.
+- **Backend Architecture:** Modular monolith (`Routes -> Controllers -> Services -> Repositories -> Models`) with shared MongoDB collections, user-owned resource isolation, and server-side RBAC.
+- **Database:** MongoDB (`MONGODB_URI`, default local `mongodb://127.0.0.1:27017/readcircle`) with curated seed catalogue and demo accounts initialized idempotently on startup.
+- **Authentication Strategy:** HMAC-SHA256 signed Bearer session tokens (`SESSION_SECRET`) with `scrypt` password hashing, token revocation (`jti` persistence), and short-lived single-use verification/reset codes.
+- **Authorization Strategy:** Server-side RBAC (`reader`, `moderator`, `admin`) + resource ownership checks + block visibility checks; client-supplied `userId` is never trusted.
+- **Important Integrations:** Curated seed book catalogue (with future external book metadata adapter slot), email delivery abstraction (logs/dev hint in local dev; SMTP/provider hook ready), Gemini API reserved (`GEMINI_API_KEY` not used in MVP backend per PRD non-goal).
+- **Current Implementation Status:** Modular MongoDB/Express backend implemented and verified with unit and integration tests.
+- **Current Development Phase:** Phase 1 — MVP (Discover, save, track, review, report, moderate).
+- **Important Constraints:**
+  - Preserve existing frontend `/api/...` route paths and JSON response shapes.
+  - Keep future organization tenancy (`tenantId`) and billing out of MVP execution paths while maintaining clean module boundaries.
+  - P1 social feed posts/comments, virtual book clubs, and reading challenges are deferred until frontend surfaces exist.
