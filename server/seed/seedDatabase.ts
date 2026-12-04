@@ -24,9 +24,15 @@ export async function ensureSeedDatabase(): Promise<void> {
   const existingBooksCount = await BookModel.countDocuments();
   const existingUsersCount = await UserModel.countDocuments();
 
-  if (existingBooksCount === 0) {
-    await BookModel.insertMany(SEED_BOOKS);
-  }
+  const seededBooks = await BookModel.bulkWrite(
+    SEED_BOOKS.map((book) => ({
+      updateOne: {
+        filter: { id: book.id },
+        update: { $setOnInsert: book },
+        upsert: true,
+      },
+    }))
+  );
 
   if (existingUsersCount === 0) {
     await UserModel.insertMany(SEED_USERS);
@@ -49,7 +55,7 @@ export async function ensureSeedDatabase(): Promise<void> {
     { upsert: true }
   );
 
-  if (existingBooksCount === 0 || existingUsersCount === 0) {
+  if (seededBooks.upsertedCount > 0 || existingBooksCount === 0 || existingUsersCount === 0) {
     logger.info('Initialized ReadCircle seed data in MongoDB');
   }
 }

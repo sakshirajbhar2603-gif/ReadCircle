@@ -220,6 +220,20 @@ export const SEED_BOOKS: SeedBook[] = [
     sourceAttribution: 'curated-seed',
   },
   {
+    id: 'atomic-habits',
+    title: 'Atomic Habits',
+    author: 'James Clear',
+    genreSlug: 'nonfiction',
+    genreLabel: 'Non-Fiction · Self-Help',
+    totalPages: 320,
+    publishedYear: 2018,
+    description:
+      'A practical guide to building good habits and breaking bad ones through small, consistent changes and systems for lasting improvement.',
+    baseRating: 0,
+    baseRatingCount: 0,
+    sourceAttribution: 'curated-seed',
+  },
+  {
     id: 'forest-of-enchantments',
     title: 'The Forest of Enchantments',
     author: 'Chitra Banerjee Divakaruni',
